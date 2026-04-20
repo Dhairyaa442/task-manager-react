@@ -27,3 +27,4 @@ export default App;
 // basic UI added
 // search feature added
 // filter feature added
+// toggle feature added
