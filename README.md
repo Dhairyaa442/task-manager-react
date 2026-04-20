@@ -1,46 +1,72 @@
-# Getting Started with Create React App
+# 📋 Task Manager Web App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A clean, interactive task management application built with **React and TypeScript**.  
+This project demonstrates core frontend engineering skills including state management, dynamic UI updates, and user interaction.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- 🔍 Real-time search across tasks  
+- 🎯 Filter tasks by status (All / Completed / Pending)  
+- ✅ Toggle task completion with a single click  
+- 📊 Dynamic task count display  
+- 🎨 Clean, responsive UI with intuitive user experience  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 🛠 Tech Stack
 
-### `npm test`
+- **Frontend:** React, TypeScript  
+- **State Management:** React Hooks (`useState`, `useEffect`)  
+- **Styling:** Inline CSS (custom layout and design)  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ⚙️ Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Clone the repository
+```bash
+git clone https://github.com/Dhairyaa442/task-manager-react.git
+cd task-manager-react
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Run the application
+npm start
 
-### `npm run eject`
+4. Open in browser
+http://localhost:3000
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+📂 Project Structure
+task-manager-react/
+├── public/
+├── src/
+│   ├── App.tsx        
+│   ├── index.tsx      
+│   └── ...
+├── package.json
+└── README.md
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+🧠 Key Concepts Demonstrated
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Component-based UI development using React
+State management with React Hooks
+Dynamic filtering and search logic
+Event handling and user interaction
+Clean and maintainable code structure
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+🔮 Future Enhancements
 
-## Learn More
+Add new task input functionality
+Persist tasks using localStorage
+Deploy the application (Vercel)
+Improve UI using component libraries (e.g., Material UI)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+👤 Author
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Dhairya Mehta
+
+GitHub: https://github.com/Dhairyaa442
+LinkedIn: https://www.linkedin.com/in/dhairya-mehta-000a12218/
