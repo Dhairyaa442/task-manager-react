@@ -28,3 +28,4 @@ export default App;
 // search feature added
 // filter feature added
 // toggle feature added
+// UI improvements
